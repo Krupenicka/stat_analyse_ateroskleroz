@@ -1,4 +1,4 @@
-data <- read.table("C:\Users\Александра\Desktop\dataset.txt", header = TRUE)
+data <- read.table("dataset.txt", header = TRUE)
 View(data)
 
 # переименовываю
